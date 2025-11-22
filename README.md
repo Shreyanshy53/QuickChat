@@ -4,10 +4,6 @@
 
 Real-Time Messaging, Instant Connections
 
-![Last Commit](https://img.shields.io/github/last-commit/elyse502/quick-chat?style=flat-square) 
-![Languages](https://img.shields.io/github/languages/top/elyse502/quick-chat?style=flat-square&color=blue)
-![License](https://img.shields.io/github/license/elyse502/quick-chat?style=flat-square)
-
 *Powered by cutting-edge technologies:*
 
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
@@ -169,7 +165,7 @@ quick-chat/
 
 1. Clone the repository:
 ```console
-git clone https://github.com/elyse502/quick-chat.git
+git clone https://github.com/<username>/quick-chat.git
 cd quick-chat
 ```
 
@@ -259,56 +255,6 @@ cd client && npm run dev
 - `receive-message` - When receiving a message
 - `user-connected` - When another user connects
 - `user-typing` - When another user is typing
-
----
-
-## Deployment
-
-### Frontend
-[![Deploy with Vercel](https://vercel.com/button)](https://quick-chat-nine-beta.vercel.app)
-
-### Backend
-Deploy to Render, Vercel, or other Node.js hosting services with MongoDB connection.
-
----
-
-## Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-
-## License
-
-Distributed under the MIT License. See [LICENSE](https://github.com/elyse502/quick-chat/blob/main/LICENSE) for more information.
-
----
-
-## 📞 Contact
-For any questions or support, please contact:
-- [**NIYIBIZI Elysée**](https://linktr.ee/niyibizi_elysee)👨🏿‍💻 | [Github](https://github.com/elyse502) | [Linkedin](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) | [Twitter](https://twitter.com/Niyibizi_Elyse).
-- **Email**: <elyseniyibizi502@gmail.com>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) [![@phenrysay](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Niyibizi_Elyse) [![pH-7](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elyse502)
-
----
-
-<div align="center">
-
-**Quick-Chat** - Where conversations happen in real-time! 🚀✨
-
-**Made with ❤️ by <i>[Elysée NIYIBIZI](https://elyse502.github.io/Elysee-Portfolio/)</i>**
-
-[⬆ Back to Top](#table-of-contents)
-
-</div>
-
-
 
 
 
